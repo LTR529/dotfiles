@@ -115,3 +115,4 @@ if ! shopt -oq posix; then
   fi
 fi
 alias dc='cd'
+alias tconf='vim ~/.bashrc'

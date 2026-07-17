@@ -116,3 +116,4 @@ if ! shopt -oq posix; then
 fi
 alias dc='cd'
 alias tconf='vim ~/.bashrc'
+PS1='\[\033[38;5;69m\]\u@\h\[\033[0m\]:\[\033[38;5;249m\]\w\[\033[0m\]\$ '
